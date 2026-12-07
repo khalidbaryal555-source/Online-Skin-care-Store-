@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pure Skin Afghanistan - د پوستکي د ساتنې محصولات او لارښوونې">
+<title>Pure Skin Afghanistan | د پوستکي ښکلا او ساتنه</title>
+<style>
+:root{--green:#456b58;--deep:#203d30;--cream:#f7f4ed;--sand:#e9e1d3;--ink:#26332c;--muted:#68736c}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Arabic",sans-serif;background:#fff;color:var(--ink);line-height:1.7}
+header{background:var(--cream);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--sand)}
+.logo{font-size:22px;font-weight:800;color:var(--deep);letter-spacing:.3px}.logo span{color:var(--green)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:14px}
+.lang{border:1px solid var(--green);background:white;color:var(--green);border-radius:20px;padding:7px 12px}
+.hero{padding:65px 7%;background:linear-gradient(110deg,#f7f4ed 0%,#e8eee7 100%);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.25;color:var(--deep);margin:0 0 15px}
+.hero p{color:var(--muted);font-size:17px;max-width:560px}
+.btn{display:inline-block;background:var(--green);color:white;padding:12px 22px;border-radius:28px;text-decoration:none;margin-top:12px}
+.hero-art{min-height:260px;border-radius:28px;background:linear-gradient(140deg,#d8e2d6,#f2e9dc);display:flex;align-items:center;justify-content:center;font-size:100px}
+section{padding:48px 6%}section h2{text-align:center;color:var(--deep);font-size:30px;margin:0 0 8px}
+.sub{text-align:center;color:var(--muted);margin:0 auto 28px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid #eee8de;border-radius:18px;overflow:hidden;background:#fff}
+.product-art{height:155px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:65px}
+.card-body{padding:16px}.card h3{margin:0 0 6px;color:var(--deep)}.card p{margin:0;color:var(--muted);font-size:14px}
+.price{font-weight:bold;color:var(--green);margin-top:9px}.order{display:inline-block;margin-top:10px;color:var(--green);font-weight:bold;text-decoration:none}
+.tips{background:var(--cream)}.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tip{background:white;border-radius:15px;padding:18px}.tip h3{color:var(--deep);margin-top:0}
+footer{background:var(--deep);color:#fff;padding:30px 6%;text-align:center}footer p{margin:5px;color:#e3ebe5}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:42px 6%}.hero-art{min-height:190px;font-size:75px}.cards,.tips-grid{grid-template-columns:1fr}.cards{max-width:460px;margin:auto}nav{gap:10px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">PURE <span>SKIN</span> AFGHANISTAN</div>
+ <nav><a href="#home">کور</a><a href="#products">محصولات</a><a href="#tips">د پوستکي لارښوونې</a><a href="#about">زموږ په اړه</a><a href="#contact">اړیکه</a></nav>
+ <button class="lang" onclick="toggleLang()">English / پښتو</button>
+</header>
+<main>
+<section class="hero" id="home">
+ <div><h1 id="heroTitle">ستاسو د پوستکي ښکلا، زموږ پاملرنه</h1>
+ <p id="heroText">د پوستکي د ورځنۍ ساتنې لپاره محصولات او ساده، ګټورې لارښوونې په یوه ځای کې ومومئ.</p>
+ <a class="btn" href="#products" id="heroButton">محصولات وګورئ</a></div>
+ <div class="hero-art" aria-label="د پوستکي ساتنې محصولات">🌿 🧴</div>
+</section>
+<section id="products">
+ <h2 id="productsTitle">زموږ محصولات</h2><p class="sub" id="productsSub">د پیل لپاره بېلګې؛ د خپلو اصلي محصولاتو نومونه او بیې وروسته بدل کړئ.</p>
+ <div class="cards">
+  <article class="card"><div class="product-art">🫧</div><div class="card-body"><h3>Face Wash</h3><p>د مخ د پاکولو لپاره نرم فېس واش.</p><div class="price">بیه: د پلورنځي سره اړیکه</div><a class="order" href="#contact">د فرمایش معلومات →</a></div></article>
+  <article class="card"><div class="product-art">💧</div><div class="card-body"><h3>Hydrating Serum</h3><p>د پوستکي د لندبل ساتلو لپاره سیرم.</p><div class="price">بیه: د پلورنځي سره اړیکه</div><a class="order" href="#contact">د فرمایش معلومات →</a></div></article>
+  <article class="card"><div class="product-art">🧴</div><div class="card-body"><h3>Moisturizer</h3><p>د پوستکي د نرمښت او لندبل لپاره کریم.</p><div class="price">بیه: د پلورنځي سره اړیکه</div><a class="order" href="#contact">د فرمایش معلومات →</a></div></article>
+ </div>
+</section>
+<section class="tips" id="tips"><h2 id="tipsTitle">د پوستکي د ساتنې لارښوونې</h2><p class="sub">ساده عادتونه د پوستکي په ورځنۍ ساتنه کې مرسته کوي.</p>
+ <div class="tips-grid"><div class="tip"><h3>۱. نرم پاکول</h3><p>مخ د خپل پوستکي له ډول سره مناسب نرم پاکوونکي په وسیله ومینځئ.</p></div><div class="tip"><h3>۲. لندبل</h3><p>له مینځلو وروسته مناسب مرطوبوونکی وکاروئ.</p></div><div class="tip"><h3>۳. د لمر ساتنه</h3><p>د ورځې په رڼا کې د SPF لرونکی سن‌سکرین وکاروئ او د محصول لارښوونې تعقیب کړئ.</p></div></div>
+</section>
+<section id="about"><h2>زموږ په اړه</h2><p class="sub">Pure Skin Afghanistan د پوستکي د ساتنې محصولاتو او ښکلايي معلوماتو لپاره یوه نمونه ویب‌پاڼه ده. دلته خپل د کاروبار اصلي معلومات ولیکئ.</p></section>
+</main>
+<footer id="contact"><h2>له موږ سره اړیکه</h2><p>د محصولاتو د بیو او فرمایش لپاره له موږ سره اړیکه ونیسئ.</p><p>WhatsApp: خپل نمبر دلته ولیکئ</p><p>افغانستان</p><p>© 2026 Pure Skin Afghanistan</p></footer>
+<script>
+let english=false;
+function toggleLang(){
+ english=!english;
+ document.documentElement.lang=english?'en':'ps';
+ document.documentElement.dir=english?'ltr':'rtl';
+ document.getElementById('heroTitle').textContent=english?'Healthy, beautiful skin starts with care':'ستاسو د پوستکي ښکلا، زموږ پاملرنه';
+ document.getElementById('heroText').textContent=english?'Discover skincare products and simple daily care tips in one place.':'د پوستکي د ورځنۍ ساتنې لپاره محصولات او ساده، ګټورې لارښوونې په یوه ځای کې ومومئ.';
+ document.getElementById('heroButton').textContent=english?'Explore products':'محصولات وګورئ';
+ document.getElementById('productsTitle').textContent=english?'Our Products':'زموږ محصولات';
+ document.getElementById('productsSub').textContent=english?'Sample items. Replace names and prices with your real products.':'د پیل لپاره بېلګې؛ د خپلو اصلي محصولاتو نومونه او بیې وروسته بدل کړئ.';
+ document.getElementById('tipsTitle').textContent=english?'Skincare Tips':'د پوستکي د ساتنې لارښوونې';
+}
+</script>
+</body></html>
